@@ -23,6 +23,7 @@ The difference between levels isn't features — it's the **relationship** betwe
 - **[Intelligence Eval](SKILL_INTELLIGENCE_EVAL.md)** — Score 11 qualities (Memory, Calibration, Voice, Awareness, Connection, Humility, Flexibility, Agency, Restraint, Predictability, Resourceful) each 0–4, totaling /44. Includes priority matrix by workflow type
 - **[Intelligence Demo](SKILL_INTELLIGENCE_DEMO.md)** — Generate tangible before/after output showing what the next level would look and feel like. Show actual output, not descriptions
 - **[Context Graph Eval](SKILL_CONTEXT_GRAPH_EVAL.md)** — Determine whether a context graph is the unlock for reaching L4 qualities, or whether simpler infrastructure suffices
+- **[Operational Fluency Eval](OPERATIONAL_FLUENCY_EVAL.md)** — Evaluate whether a workflow, team, or organization can answer the questions its agents need. Scores answerability across source reach, entity resolution, attribution, traversal, temporality, decision memory, and epistemic quality
 - **[Growth Guide](SKILL_GROWTH_GUIDE.md)** — Compose all frameworks into a step-by-step interactive walkthrough ending with a concrete growth plan
 
 ### How They Compose
@@ -58,6 +59,13 @@ Input: Any workflow/skill
 └────────────────────────────┘
          ↓
       Output: Growth Plan
+
+Environment-level extension:
+
+┌────────────────────────────┐
+│ OPERATIONAL FLUENCY EVAL   │  Can the surrounding environment answer
+│                            │  the questions its agents need?
+└────────────────────────────┘
 ```
 
 Each framework is independently useful. Use one or compose them.
@@ -72,6 +80,15 @@ Each framework is independently useful. Use one or compose them.
 4. **Run Intelligence Eval** — which qualities matter for this workflow type?
 5. **Run Intelligence Demo** — what would the next level feel like?
 6. **Compile a Growth Plan** — concrete next steps
+
+### Environment-Level Eval
+
+Use **Operational Fluency Eval** when the question is bigger than one workflow:
+
+- Can this team or organization answer the questions its agents need?
+- Are failures caused by model quality, or by missing linked context?
+- Which sources, entities, and relationships would unlock better answers?
+- What should a private scorecard and plain-English failure explainer say?
 
 ### As Claude Code Skills
 
